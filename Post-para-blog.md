@@ -1,4 +1,3 @@
-![Cambio Climático](https://example.com/cambio_climatico_header.jpg)
 
 ### Cambio Climático: Causas, Consecuencias y Soluciones Urgentes
 
