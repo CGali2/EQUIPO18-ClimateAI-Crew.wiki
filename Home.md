@@ -5,7 +5,7 @@
 * [Post para blog](https://github.com/CGali2/EQUIPO18-BEDU/wiki/Post-para-blog)
 * [Post para redes sociales](https://github.com/CGali2/EQUIPO18-BEDU/wiki/Post-para-redes-sociales)
 
-Integrantes:
+##Integrantes:
 * Arely Morales
 * Jr Esaud Torres C.
 * Celina Galindo
