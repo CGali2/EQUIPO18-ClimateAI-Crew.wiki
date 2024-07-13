@@ -16,3 +16,4 @@ Te invitamos a leer nuestro último artículo **"Cambio Climático: Causas, Cons
 
 ¡La acción individual es clave para un futuro sostenible!
 
+[Link](https://github.com/CGali2/EQUIPO18-BEDU/wiki/Articulo-para-revista)
