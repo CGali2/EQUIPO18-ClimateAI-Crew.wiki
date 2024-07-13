@@ -42,6 +42,9 @@ Cada uno de nosotros puede contribuir de manera significativa a mitigar el cambi
 - Reciclar y minimizar el desperdicio.
 - Ahorrar agua y energía en casa.
 
+![Tecnología limpia](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOrUa2Rw5_WemoPlr6ymiPuY0_l4ioKAbKXQ&s)
+
+
 #### Conclusión
 
 El cambio climático es una crisis global que requiere acción inmediata y concertada. A través de avances tecnológicos, políticas efectivas, responsabilidad corporativa y una educación adecuada, podemos mitigar sus efectos y proteger nuestro planeta para futuras generaciones. La acción individual, combinada con esfuerzos colectivos, es esencial para enfrentar este desafío urgente.
