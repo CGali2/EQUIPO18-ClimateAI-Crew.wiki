@@ -1,3 +1,4 @@
+![Imagen de cambio climático](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_ygBwu_Ha4MENlzwow7_rlrce4TlsD0pLA&s)
 # Cambio Climático: Causas, Consecuencias y Soluciones Urgentes
 
 El cambio climático es uno de los mayores desafíos que enfrenta la humanidad en el siglo XXI. Sus efectos adversos afectan todos los rincones del planeta, alterando patrones climáticos, elevando los niveles del mar y perturbando ecosistemas. Entender sus causas y encontrar soluciones efectivas es crucial para mitigar su impacto y asegurar un futuro sostenible.
