@@ -20,6 +20,7 @@ La agricultura contribuye significativamente al cambio climático, representando
 
 El sector de residuos es una fuente notable de emisiones de metano, representando aproximadamente el 20% de las emisiones globales de este gas. El metano se produce durante la descomposición de residuos orgánicos en vertederos y otros entornos anaeróbicos. Soluciones como desviar los residuos orgánicos a instalaciones de compostaje y la rehabilitación de vertederos pueden reducir significativamente estas emisiones.
 
+![Consecuencias cambio climático](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIAwKPZT6yW4_St5K2-r-InZxQiVJLBiGUzA&s)
 ## Consecuencias del Cambio Climático
 
 ### Disrupción de Ecosistemas
@@ -33,6 +34,8 @@ Los cambios en los patrones de temperatura y precipitación afectan las funcione
 ### Cambios en los Patrones Climáticos
 
 La degradación de los bosques y otros ecosistemas contribuye a una disminución de las precipitaciones regionales y locales, exacerbando los impactos del cambio climático. En la cuenca del Amazonas, la pérdida de cobertura forestal podría reducir las precipitaciones en un 20% y aumentar las temperaturas superficiales.
+
+![Soluciones](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXvnwMSC9mSOrG7JeomlXeMaG6-JCQG_UEqA&s)
 
 ## Soluciones Urgentes
 
@@ -51,6 +54,8 @@ Las empresas deben adoptar energías renovables, promover la eficiencia energét
 ### Educación y Concienciación
 
 La educación es fundamental en la lucha contra el cambio climático. Equipar a las personas con conocimientos sobre el cambio climático y sus impactos les permite tomar acciones informadas. Programas educativos que promuevan la sostenibilidad y fomenten cambios de comportamiento son cruciales para crear una cultura de responsabilidad ambiental.
+
+![Concluison](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXEt4UyTQc9aga1oXT0SixqnKFG7wB5yGabg&s)
 
 ## Conclusión
 
