@@ -11,7 +11,6 @@ Las actividades humanas son las principales impulsoras del cambio climático. La
 
 Los efectos del cambio climático en los sistemas naturales y la biodiversidad son profundos. Acelera el deterioro de ecosistemas, lleva a la pérdida de especies y altera los ciclos naturales del agua, afectando a todas las formas de vida que dependen de condiciones específicas. Los cambios en los patrones de temperatura y precipitación afectan las funciones fisiológicas y los comportamientos de las especies, obligando a algunas a migrar y poniendo en peligro su supervivencia.
 
-![Impacto en la Biodiversidad](https://example.com/impacto_biodiversidad.jpg)
 
 #### Consecuencias Globales
 
@@ -25,7 +24,6 @@ La innovación en tecnología limpia es fundamental. Las energías renovables, c
 **2. Políticas Gubernamentales:**  
 Los gobiernos juegan un papel crucial en la lucha contra el cambio climático. La implementación de políticas como el Sistema Nacional de Cambio Climático en México y la Ley General de Cambio Climático son pasos importantes para guiar los esfuerzos nacionales. Además, acuerdos internacionales como el Protocolo de Kioto y el Acuerdo de París son esenciales para coordinar acciones globales.
 
-![Soluciones Tecnológicas](https://example.com/soluciones_tecnologicas.jpg)
 
 **3. Responsabilidad Corporativa:**  
 Las empresas deben adoptar energías renovables, promover la eficiencia energética e invertir en tecnologías de captura de carbono. Prepararse para los impactos del cambio climático implica construir infraestructuras resilientes y diversificar cultivos para mejorar la seguridad alimentaria.
