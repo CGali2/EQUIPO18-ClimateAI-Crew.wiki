@@ -4,7 +4,7 @@ El cambio climático es uno de los desafíos más grandes que enfrentamos en el 
 
 
 
-Te invitamos a leer nuestro último artículo **"Cambio Climático: Causas, Consecuencias y Soluciones Urgentes"** donde exploramos en profundidad este fenómeno y, sobre todo, destacamos cómo podemos contribuir individualmente:
+Te invitamos a leer nuestro último [artículo **"Cambio Climático: Causas, Consecuencias y Soluciones Urgentes"**](https://github.com/CGali2/EQUIPO18-BEDU/wiki/Articulo-para-revista) donde exploramos en profundidad este fenómeno y, sobre todo, destacamos cómo podemos contribuir individualmente:
 
 ### Acciones Individuales para un Futuro Sostenible
 
