@@ -1,5 +1,5 @@
 
-![Imagen de cambio climático](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_ygBwu_Ha4MENlzwow7_rlrce4TlsD0pLA&s)
+![cambio climático](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_ygBwu_Ha4MENlzwow7_rlrce4TlsD0pLA&s)
 
 
 # Cambio Climático: Causas, Consecuencias y Soluciones Urgentes
