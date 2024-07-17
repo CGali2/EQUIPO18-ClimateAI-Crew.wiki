@@ -10,3 +10,9 @@
 ### Jr Esaud Torres C.
 ### Celina Galindo
 
+##Referencias:
+https://www.un.org/es/climatechange/what-is-climate-change
+https://www.acciona.com/es/cambio-climatico/
+https://es.greenpeace.org/es/trabajamos-en/cambio-climatico/
+https://www.un.org/es/global-issues/climate-change
+https://www.enelgreenpower.com/es/learning-hub/transicion-energetica/cambio-climatico-causas-consecuencias
