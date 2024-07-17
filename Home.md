@@ -1,4 +1,4 @@
-# 👋Bienvenido al proyecto "**Creación de Contenido con ChatGPT**"
+# 👋Bienvenido al proyecto "**Creación de Contenido con ChatGPT**" del equipo Climate AI Crew
 
 ## Cambio Climático: Causas, Consecuencias y Soluciones Urgentes🌍
 ### [Articulo para revista](https://github.com/CGali2/EQUIPO18-BEDU/wiki/Articulo-para-revista)
